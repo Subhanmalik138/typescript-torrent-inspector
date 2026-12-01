@@ -1,0 +1,3 @@
+Hello from TorrentInspector!
+This file is the payload of examples/sample.torrent.
+Download it, corrupt a byte, and watch `verify` catch exactly one piece.
